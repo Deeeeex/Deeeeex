@@ -2,15 +2,13 @@
 
 I study multimodal reasoning and video understanding at Beihang University. My work explores how models find the right moment in a video and check their reasoning against what they see.
 
-[Personal website](https://deeeeex.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=DRzNu6oAAAAJ)
+[Personal website](https://deeeeex.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=DRzNu6oAAAAJ) · [chenjh24@buaa.edu.cn](mailto:chenjh24@buaa.edu.cn)
 
 ### Research Paper
 
-| Paper | Publication |
-| --- | --- |
-| [**MathSE**](https://zheny2751-dotcom.github.io/MathSE.github.io/) | [AAAI 2026](https://doi.org/10.1609/aaai.v40i24.39100) |
-| [**Grounding with Confidence**](https://github.com/Alibaba-VELLDEPTH/Grounding-with-Confidence) | [arXiv · 2609.39883](https://arxiv.org/abs/2609.39883) |
-| [**MetaVideoAgent**](https://github.com/Alibaba-VELLDEPTH/MetaVideoAgent) | [arXiv · 2608.04587](https://arxiv.org/abs/2608.04587) |
+- [**MathSE**](https://zheny2751-dotcom.github.io/MathSE.github.io/) · [AAAI 2026](https://doi.org/10.1609/aaai.v40i24.39100)
+- [**Grounding with Confidence**](https://github.com/Alibaba-VELLDEPTH/Grounding-with-Confidence) · [arXiv 2609.39883](https://arxiv.org/abs/2609.39883)
+- [**MetaVideoAgent**](https://github.com/Alibaba-VELLDEPTH/MetaVideoAgent) · [arXiv 2608.04587](https://arxiv.org/abs/2608.04587)
 
 ### Contributor
 
