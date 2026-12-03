@@ -1,4 +1,4 @@
-# Jinhao Chen
+## Hi there 👋
 
 I study multimodal reasoning and video understanding at Beihang University. My work explores how models find the right moment in a video and check their reasoning against what they see.
 
