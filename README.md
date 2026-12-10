@@ -6,7 +6,7 @@ I study multimodal reasoning and video understanding at Beihang University. My w
 
 ### Research Papers
 
-- [**CATCH**](https://github.com/Deeeeex/CATCH-Bench) · AAAI 2027 · [Dataset](https://huggingface.co/datasets/DexterChan/CATCH)
+- [**CATCH**](https://github.com/Deeeeex/CATCH-Bench) · AAAI 2027 · [arXiv](https://arxiv.org/abs/2612.15367) · [Dataset](https://huggingface.co/datasets/DexterChan/CATCH)
 - [**Adaptive KLA**](https://github.com/Deeeeex/Communication-Aware-Adaptive-KLA) · [Information Fusion 2027](https://doi.org/10.1016/j.inffus.2026.104907)
 - [**MathSE**](https://zheny2751-dotcom.github.io/MathSE.github.io/) · [AAAI 2026](https://doi.org/10.1609/aaai.v40i24.39100)
 - [**Grounding with Confidence**](https://github.com/Alibaba-VELLDEPTH/Grounding-with-Confidence) · [arXiv 2609.39883](https://arxiv.org/abs/2609.39883)
