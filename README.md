@@ -15,5 +15,5 @@ I study multimodal reasoning and video understanding at Beihang University. My w
 ### Contributor
 
 <!-- contributors:start -->
-[OpenMontage](https://github.com/OpenMontageInc/OpenMontage) · [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) · [autoclip](https://github.com/zhouxiaoka/autoclip)
+[lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) · [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) · [autoclip](https://github.com/zhouxiaoka/autoclip)
 <!-- contributors:end -->
